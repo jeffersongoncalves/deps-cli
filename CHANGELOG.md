@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.2.1] - 2026-12-03
+
+### Bug Fixes
+
+- **deps:** Update symfony/filesystem for CVE-2026-135803 (#20)
+
+### CI/CD
+
+- Auto-merge dependabot github-actions minor/patch (#17)
+- Sync dependabot-auto-merge with the approved template (#19)
+
 ## [1.2.0] - 2026-11-04
 
 ### CI/CD
